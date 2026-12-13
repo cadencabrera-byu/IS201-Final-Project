@@ -1,0 +1,62 @@
+/* General page styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263238;
+    background-color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation and footer */
+.navbar, footer {
+    background-color: #17324d !important;
+}
+
+.navbar .nav-link {
+    color: #ffffff;
+}
+
+/* Homepage header */
+header {
+    background-color: #eef2f5 !important;
+    padding: 90px 20px !important;
+}
+
+header h1 {
+    color: #17324d;
+    letter-spacing: 1px;
+}
+
+/* Section headings */
+h2 {
+    color: #17324d;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn-dark {
+    background-color: #17324d;
+    border-color: #17324d;
+}
+
+.btn-dark:hover {
+    background-color: #294e70;
+    border-color: #294e70;
+}
+
+/* Main content */
+main {
+    flex: 1;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    font-size: 14px;
+}/* Professional profile photograph */
+.profile-photo {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 12px;
+}
